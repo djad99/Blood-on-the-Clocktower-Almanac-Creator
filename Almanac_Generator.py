@@ -13,12 +13,15 @@ WNS_COLS_NUM = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}nu
 file_name = ""
 
 characters = []
+jinx_list = []
 
 script_file = ""
 master_almanac_filename = "almanac.json"
 master_almanac = json.load(open(master_almanac_filename, "r"))
 sao_order_filename = "SAO.json"
 sao_order = json.load(open(sao_order_filename, "r"))
+jinxes_filename = "jinx.json"
+jinxes = json.load(open(jinxes_filename, "r"))
 
 def init_characters():
     global master_almanac
@@ -50,6 +53,12 @@ def add_horizontal_line(paragraph):
 
 
 def add_characters(doc, is_script_almanac):
+
+    # Cover page is needed if it's in TOMD order
+    if is_script_almanac:
+        title = "Townsfolk"
+        image_path = "Images/Extra_Images/Generic_townsfolk.png"
+        cover_page(doc, title, image_path)
     # This creates 2 columns -- seems api support is not coming outside of this
     section = doc.add_section(WD_SECTION.NEW_PAGE)
     section.top_margin = Inches(0.5)
@@ -70,15 +79,55 @@ def add_characters(doc, is_script_almanac):
         elif character_information[10]["type"] == "Traveller":
             character_color = RGBColor(0x9B, 0x00, 0x9B)
         elif character_information[10]["type"] == "Fabled":
-            character_color = RGBColor(0xFF, 0xD5, 0x05)
+            character_color = RGBColor(0xEA, 0xBC, 0x00)
+        elif character_information[10]["type"] == "Loric":
+            character_color = RGBColor(0x34, 0x55, 0x00)
 
         # If creating a script almanac, the character type changes, and there's an uneven amount of characters
         # in a section, make a column break
-        if character_information[10]["type"] != cached_type and not is_even and is_script_almanac:
+        if character_information[10]["type"] != cached_type and is_script_almanac:
+            if not is_even:
+                dummy_paragraph = doc.add_paragraph()
+                dummy_paragraph_run = dummy_paragraph.add_run()
+                dummy_paragraph_run.add_break(WD_BREAK.COLUMN)
+                is_even = True
+            # Cover page is needed if it's in TOMD order
+            title = ""
+            image_path = "Images/Extra_Images/Generic_"
+            if (character_information[10]["type"] == "Outsider"):
+                title = "Outsiders"
+                image_path += "outsider"
+            elif (character_information[10]["type"] == "Minion"):
+                title = "Minions"
+                image_path += "minion"
+            elif (character_information[10]["type"] == "Demon"):
+                title = "Demons"
+                image_path += "demon"
+            elif (character_information[10]["type"] == "Traveller"):
+                title = "Travellers"
+                image_path += "traveller"
+            elif (character_information[10]["type"] == "Fabled"):
+                title = "Fabled"
+                image_path += "fabled"
+            elif (character_information[10]["type"] == "Loric"):
+                title = "Loric"
+                image_path += "loric"
+            image_path += ".png"
+            cover_page(doc, title, image_path)
+
+            # This creates 2 columns -- seems api support is not coming outside of this
+            section = doc.add_section(WD_SECTION.NEW_PAGE)
+            section.top_margin = Inches(0.5)
+            section.bottom_margin = Inches(0.5)
+            section.left_margin = Inches(0.5)
+            section.right_margin = Inches(0.5)
+            section._sectPr.xpath("./w:cols")[0].set(WNS_COLS_NUM, "2")
+
+            first_character = True
+        elif not first_character:
             dummy_paragraph = doc.add_paragraph()
             dummy_paragraph_run = dummy_paragraph.add_run()
             dummy_paragraph_run.add_break(WD_BREAK.COLUMN)
-            is_even = True
 
         image_file_path = "Images/Official Characters/"
 
@@ -192,12 +241,92 @@ def add_characters(doc, is_script_almanac):
         count += 1
         is_even = not is_even
         cached_type = character_information[10]["type"]
-        if count != len(characters):
-            dummy_paragraph = doc.add_paragraph()
-            dummy_paragraph_run = dummy_paragraph.add_run()
-            dummy_paragraph_run.add_break(WD_BREAK.COLUMN)
 
     return doc
+
+def cover_page(doc, title, image_path):
+    section = doc.add_section(WD_SECTION.NEW_PAGE)
+    section.top_margin = Inches(0.5)
+    section.bottom_margin = Inches(0.5)
+    section.left_margin = Inches(0.5)
+    section.right_margin = Inches(0.5)
+    section._sectPr.xpath("./w:cols")[0].set(WNS_COLS_NUM, "1")
+
+    cover_paragraph = doc.add_paragraph()
+    cover_paragraph_run = cover_paragraph.add_run("\n\n\n\n" + title)
+    cover_paragraph_run.font.size = Pt(30)
+    cover_paragraph_run.font.name = "Dumbledor 1"
+    cover_paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    doc.add_picture(image_path, height=Inches(3))
+    doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+    return doc
+
+def add_jinxes(doc):
+    if not jinx_exists():
+        return doc
+
+    # Add the Djinn symbol
+    title = "JINXES"
+    doc = cover_page(doc, title, "Images/Official Characters/Icon_djinn.png")
+
+    # Add the jinxes
+    section = doc.add_section(WD_SECTION.NEW_PAGE)
+    section.top_margin = Inches(0.5)
+    section.bottom_margin = Inches(0.5)
+    section.left_margin = Inches(0.5)
+    section.right_margin = Inches(0.5)
+    section._sectPr.xpath("./w:cols")[0].set(WNS_COLS_NUM, "1")
+
+    for jinx in jinx_list:
+        paragraph = doc.add_paragraph()
+        jinx_char_1 = jinx["character_1"]
+        jinx_char_2 = jinx["character_2"]
+        run_1 = paragraph.add_run(master_almanac["characters"][jinx_char_1][0]["name"])
+        if master_almanac["characters"][jinx_char_1][8]["alignment"] == "Good":
+            run_1.font.color.rgb = RGBColor(0x06, 0x63, 0xB9)
+        elif master_almanac["characters"][jinx_char_1][8]["alignment"] == "Evil":
+            run_1.font.color.rgb = RGBColor(0x9B, 0x00, 0x00)
+        run_1.font.size = Pt(16)
+        run_1.font.name = "Dumbledor 1"
+        run_1.bold = True
+
+        divide_run = paragraph.add_run(" / ")
+        divide_run.bold = True
+        divide_run.font.size = Pt(12)
+        divide_run.font.name = "Dumbledor 1"
+
+        run_2 = paragraph.add_run(master_almanac["characters"][jinx_char_2][0]["name"])
+        if master_almanac["characters"][jinx_char_2][8]["alignment"] == "Good":
+            run_2.font.color.rgb = RGBColor(0x06, 0x63, 0xB9)
+        elif master_almanac["characters"][jinx_char_2][8]["alignment"] == "Evil":
+            run_2.font.color.rgb = RGBColor(0x9B, 0x00, 0x00)
+        run_2.font.size = Pt(16)
+        run_2.font.name = "Dumbledor 1"
+        run_2.bold = True
+
+        jinx_text_run = paragraph.add_run(": " + jinx["jinx"])
+        jinx_text_run.font.size = Pt(12)
+        jinx_text_run.font.name = "Franklin Gothic Book"
+    return doc
+
+
+def jinx_exists():
+    global characters
+    ret = False
+    for i in range(len(characters)):
+        char_1 = characters[i]
+        for j in range(i+1, len(characters)):
+            char_2 = characters[j]
+            for jinx in jinxes["JINXES"]:
+                jinx_char_1 = jinx["character_1"]
+                jinx_char_2 = jinx["character_2"]
+                if (jinx_char_1 == char_1 and jinx_char_2 == char_2) or (jinx_char_2 == char_1 and jinx_char_1 == char_2):
+                    # Found a unique jinx
+                    jinx_list.append(jinx)
+                    ret = True
+
+    return ret
 
 def tomd_order():
     global characters
@@ -208,6 +337,7 @@ def tomd_order():
     demons = []
     travellers = []
     fabled = []
+    loric = []
 
     for character in characters:
         if master_almanac["characters"][character][10]["type"] == "Townsfolk":
@@ -220,8 +350,10 @@ def tomd_order():
             demons.append(character)
         elif master_almanac["characters"][character][10]["type"] == "Traveller":
             travellers.append(character)
-        else:
+        elif master_almanac["characters"][character][10]["type"] == "Fabled":
             fabled.append(character)
+        else:
+            loric.append(character)
 
     if "y" in input("Would you like this sorted in Steven Approved Order?").lower():
         townsfolk = sort_characters(townsfolk, "Townsfolk")
@@ -235,6 +367,7 @@ def tomd_order():
     characters.extend(demons)
     characters.extend(travellers)
     characters.extend(fabled)
+    characters.extend(loric)
 
 
 def filter_characters(script_characters):
@@ -252,7 +385,6 @@ def filter_characters(script_characters):
     tmp_list = [value for value in characters_appearing if value in characters]
 
     # Got all of the characters we need, now to sort them by character type.
-    
     characters = tmp_list
     tomd_order()
 
@@ -284,6 +416,8 @@ def create_master_almanac():
         doc = add_characters(doc, True)
     else:
         doc = add_characters(doc, False)
+
+    doc = add_jinxes(doc)
 
     doc.save("Master Almanac.docx")
 
@@ -355,6 +489,7 @@ def create_sub_almanac():
 
     doc = add_characters(doc, True)
 
+    doc = add_jinxes(doc)
     doc.save(title+".docx")
 
 
@@ -395,7 +530,7 @@ def add_character():
         alignment = "Evil"
     elif type == "Traveller":
         alignment = "Both"
-    elif type == "Fabled":
+    elif type == "Fabled" or type == "Loric":
         alignment = "Storyteller"
 
     addition = [{
@@ -431,7 +566,7 @@ def add_character():
         json.dump(master_almanac, f, indent=4)
 
     # Return early if there isn't 
-    if type == "Traveller" or type == "Fabled":
+    if type == "Traveller" or type == "Fabled" or type == "Loric":
         return
 
     character_after_sao = ""
@@ -452,9 +587,29 @@ def add_character():
         json.dump(sao_order, f, indent=4)
 
 
+def add_jinx():
+    char_1 = transform_character_name(input("First Jinxed character : "))
+    char_2 = transform_character_name(input("Second Jinxed character : "))
+
+    jinx_text = input("Text of jinx: ")
+
+    jinx = {
+            "character_1" : char_1,
+            "character_2" : char_2,
+            "jinx" : jinx_text
+        }
+
+    jinxes["JINXES"].append(jinx)
+
+    with open(jinxes_filename, 'w') as f:
+        json.dump(jinxes, f, indent=4)
+
+
 init_characters()
 if "y" in input("Would you like to add a character: ").lower():
     add_character()
+elif "y" in input("Would you like to add a Jinx: ").lower():
+    add_jinx()
 else:
     print("Creating an almanac!")
     if "y" in input("Would you want to create a master almanac: ").lower():

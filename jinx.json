@@ -1,0 +1,664 @@
+{
+    "JINXES": [
+        {
+            "character_1": "alchemist",
+            "character_2": "boffin",
+            "jinx": "If the Alchemist has the Boffin ability, the Alchemist does not learn what ability the Demon has."
+        },
+        {
+            "character_1": "alchemist",
+            "character_2": "marionette",
+            "jinx": "An Alchemist-Marionette has no Marionette ability & the Marionette is in play."
+        },
+        {
+            "character_1": "alchemist",
+            "character_2": "mastermind",
+            "jinx": "An Alchemist-Mastermind has no Mastermind ability & the Mastermind is not-in-play."
+        },
+        {
+            "character_1": "alchemist",
+            "character_2": "organgrinder",
+            "jinx": "If the Alchemist has the Organ Grinder ability, the Organ Grinder is in play. If both are sober, both are drunk."
+        },
+        {
+            "character_1": "alchemist",
+            "character_2": "spy",
+            "jinx": "An Alchemist-Spy has no Spy ability & a Spy is in play. After each execution, a living Alchemist-Spy may publicly guess a living player as the Spy. If correct, the Demon must choose the Spy tonight."
+        },
+        {
+            "character_1": "alchemist",
+            "character_2": "summoner",
+            "jinx": "The Alchemist-Summoner does not get bluffs, and chooses which Demon but not which player. If they die before this happens, evil wins. [No Demon]"
+        },
+        {
+            "character_1": "alchemist",
+            "character_2": "wraith",
+            "jinx": "An Alchemist-Wraith has no Wraith ability & a Wraith is in play. After each execution, a living Alchemist-Wraith may publicly guess a living player as the Wraith. If correct, the Demon must choose the Wraith tonight."
+        },
+        {
+            "character_1": "alchemist",
+            "character_2": "widow",
+            "jinx": "An Alchemist-Widow has no Widow ability & a Widow is in play. After each execution, a living Alchemist-Widow may publicly guess a living player as the Widow. If correct, the Demon must choose the Widow tonight."
+        },
+        {
+            "character_1": "bountyhunter",
+            "character_2": "kazali",
+            "jinx": "If the Kazali turns the Bounty Hunter into a Minion, an evil Townsfolk is not created."
+        },
+        {
+            "character_1": "bountyhunter",
+            "character_2": "philosopher",
+            "jinx": "If the Philosopher gains the Bounty Hunter ability, a Townsfolk might turn evil."
+        },
+        {
+            "character_1": "cannibal",
+            "character_2": "butler",
+            "jinx": "If the Cannibal gains the Butler ability, the Cannibal learns this."
+        },
+        {
+            "character_1": "cannibal",
+            "character_2": "juggler",
+            "jinx": "If the Juggler guesses on their first day and dies by execution, tonight the living Cannibal learns how many guesses the Juggler got correct."
+        },
+        {
+            "character_1": "cannibal",
+            "character_2": "poppygrower",
+            "jinx": "If the Cannibal eats the Poppy Grower, then dies or loses the Poppy Grower ability, the Demon and Minions learn each other that night"
+        },
+        {
+            "character_1": "cannibal",
+            "character_2": "princess",
+            "jinx": "If the Cannibal nominated, executed, & killed the Princess today, the Demon doesn\u2019t kill tonight."
+        },
+        {
+            "character_1": "cannibal",
+            "character_2": "zealot",
+            "jinx": "If the Cannibal gains the Zealot ability, the Cannibal learns this."
+        },
+        {
+            "character_1": "mathematician",
+            "character_2": "chambermaid",
+            "jinx": "The Chambermaid can detect if the Mathematician will wake tonight."
+        },
+        {
+            "character_1": "mathematician",
+            "character_2": "drunk",
+            "jinx": "The Mathematician might learn if the Drunk's ability yielded false info or failed to work properly."
+        },
+        {
+            "character_1": "mathematician",
+            "character_2": "lunatic",
+            "jinx": "The Mathematician might learn if the Lunatic attacks a different player than the real Demon attacked."
+        },
+        {
+            "character_1": "mathematician",
+            "character_2": "marionette",
+            "jinx": "The Mathematician might learn if the Marionette's ability yielded false info or failed to work properly."
+        },
+        {
+            "character_1": "magician",
+            "character_2": "legion",
+            "jinx": "The Magician wakes with Legion and might register as evil. Legion knows if a Magician is in play, but not which player it is."
+        },
+        {
+            "character_1": "magician",
+            "character_2": "marionette",
+            "jinx": "If the Magician is alive, the Demon doesn't know which neighbor is the Marionette."
+        },
+        {
+            "character_1": "magician",
+            "character_2": "spy",
+            "jinx": "When the Spy sees the Grimoire, the Demon and Magician's character tokens are removed."
+        },
+        {
+            "character_1": "magician",
+            "character_2": "vizier",
+            "jinx": "If the Vizier is in play, the Magician has no ability but is immune to the Vizier's ability."
+        },
+        {
+            "character_1": "magician",
+            "character_2": "widow",
+            "jinx": "When the Widow sees the Grimoire, the Demon and Magician's character tokens are removed."
+        },
+        {
+            "character_1": "magician",
+            "character_2": "wraith",
+            "jinx": "After each execution, the living Magician may publicly guess a living player as the Wraith. If correct, the Demon must choose the Wraith tonight."
+        },
+        {
+            "character_1": "butler",
+            "character_2": "organgrinder",
+            "jinx": "If the Organ Grinder is causing eyes closed voting, the Butler may raise their hand to vote but their vote is only counted if their master voted too."
+        },
+        {
+            "character_1": "heretic",
+            "character_2": "baron",
+            "jinx": "Only 1 jinxed character can be in play."
+        },
+        {
+            "character_1": "heretic",
+            "character_2": "godfather",
+            "jinx": "Only 1 jinxed character can be in play."
+        },
+        {
+            "character_1": "heretic",
+            "character_2": "lleech",
+            "jinx": "Only 1 jinxed character can be in play."
+        },
+        {
+            "character_1": "heretic",
+            "character_2": "pithag",
+            "jinx": "Only 1 jinxed character can be in play."
+        },
+        {
+            "character_1": "heretic",
+            "character_2": "spy",
+            "jinx": "Only 1 jinxed character can be in play."
+        },
+        {
+            "character_1": "heretic",
+            "character_2": "widow",
+            "jinx": "Only 1 jinxed character can be in play."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "baron",
+            "jinx": "If the Storyteller would gain the Baron ability, up to two players become Outsiders."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "boomdandy",
+            "jinx": "If the Storyteller would gain the Boomdandy ability, a player becomes the Boomdandy."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "eviltwin",
+            "jinx": "If the Storyteller would gain the Evil Twin ability, a player becomes the Evil Twin."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "fearmonger",
+            "jinx": "If the Storyteller would gain the Fearmonger ability, a Minion gains it, and learns this."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "goblin",
+            "jinx": "If the Storyteller would gain the Goblin ability, a Minion gains it, and learns this."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "marionette",
+            "jinx": "If the Storyteller would gain the Marionette ability, one of the Demon's good neighbors becomes the Marionette."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "scarletwoman",
+            "jinx": "If the Storyteller would gain the Scarlet Woman ability, a Minion gains it, and learns this."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "spy",
+            "jinx": "If the Storyteller would gain the Spy ability, a Minion gains it, and learns this."
+        },
+        {
+            "character_1": "plaguedoctor",
+            "character_2": "wraith",
+            "jinx": "If the Storyteller would gain the Wraith ability, a Minion gains it, and learns this."
+        },
+        {
+            "character_1": "recluse",
+            "character_2": "ogre",
+            "jinx": "If the Recluse registers as evil to the Ogre, the Ogre learns that they are evil."
+        },
+        {
+            "character_1": "recluse",
+            "character_2": "sage",
+            "jinx": "The Recluse might register as the Demon to the Sage."
+        },
+        {
+            "character_1": "boffin",
+            "character_2": "cultleader",
+            "jinx": "If the Demon has the Cult Leader ability, they can\u2019t turn good due to this ability."
+        },
+        {
+            "character_1": "boffin",
+            "character_2": "drunk",
+            "jinx": "The Demon cannot have the Drunk ability."
+        },
+        {
+            "character_1": "boffin",
+            "character_2": "goon",
+            "jinx": "If the Demon has the Goon ability, they can\u2019t turn good due to this ability."
+        },
+        {
+            "character_1": "boffin",
+            "character_2": "heretic",
+            "jinx": "The Demon cannot have the Heretic ability."
+        },
+        {
+            "character_1": "boffin",
+            "character_2": "ogre",
+            "jinx": "The Demon cannot have the Ogre ability."
+        },
+        {
+            "character_1": "boffin",
+            "character_2": "politician",
+            "jinx": "The Demon cannot have the Politician ability."
+        },
+        {
+            "character_1": "boffin",
+            "character_2": "villageidiot",
+            "jinx": "If there is a spare token, the Boffin can give the Demon the Village Idiot ability."
+        },
+        {
+            "character_1": "cerenovus",
+            "character_2": "goblin",
+            "jinx": "The Cerenovus may choose to make a player mad that they are the Goblin."
+        },
+        {
+            "character_1": "marionette",
+            "character_2": "balloonist",
+            "jinx": "If the Marionette thinks that they are the Balloonist, an Outsider might have been added during setup."
+        },
+        {
+            "character_1": "marionette",
+            "character_2": "huntsman",
+            "jinx": "If the Marionette thinks that they are the Huntsman, the Damsel was added during setup."
+        },
+        {
+            "character_1": "marionette",
+            "character_2": "kazali",
+            "jinx": "If there would be a Marionette in play, they enter play after the Demon & must start as their neighbor."
+        },
+        {
+            "character_1": "marionette",
+            "character_2": "lilmonsta",
+            "jinx": "If there would be a Marionette in play, they enter play after the Demon & must start as their neighbor."
+        },
+        {
+            "character_1": "marionette",
+            "character_2": "summoner",
+            "jinx": "If there would be a Marionette in play, they enter play after the Demon & must start as their neighbor."
+        },
+        {
+            "character_1": "mastermind",
+            "character_2": "vigormortis",
+            "jinx": "A Mastermind that has their ability keeps it if the Vigormortis dies."
+        },
+        {
+            "character_1": "pithag",
+            "character_2": "cultleader",
+            "jinx": "If the Pit-Hag turns an evil player into the Cult Leader, they can't turn good due to their own ability."
+        },
+        {
+            "character_1": "pithag",
+            "character_2": "damsel",
+            "jinx": "If a Pit-Hag creates a Damsel, the Storyteller chooses which player it is."
+        },
+        {
+            "character_1": "pithag",
+            "character_2": "goon",
+            "jinx": "If the Pit-Hag turns an evil player into the Goon, they can't turn good due to their own ability."
+        },
+        {
+            "character_1": "pithag",
+            "character_2": "ogre",
+            "jinx": "If the Pit-Hag turns an evil player into the Ogre, they can't turn good due to their own ability."
+        },
+        {
+            "character_1": "pithag",
+            "character_2": "politician",
+            "jinx": "If the Pit-Hag turns an evil player into the Politician, they can't turn good due to their own ability."
+        },
+        {
+            "character_1": "pithag",
+            "character_2": "villageidiot",
+            "jinx": "If there is a spare token, the Pit-Hag can create an extra Village Idiot. If so, the drunk Village Idiot might change."
+        },
+        {
+            "character_1": "scarletwoman",
+            "character_2": "alhadikhia",
+            "jinx": "If there would be two Demons, one of which was the Scarlet Woman, the Scarlet Woman becomes the Scarlet Woman again."
+        },
+        {
+            "character_1": "scarletwoman",
+            "character_2": "fanggu",
+            "jinx": "If there would be two Demons, one of which was the Scarlet Woman, the Scarlet Woman remains the Scarlet Woman."
+        },
+        {
+            "character_1": "spy",
+            "character_2": "damsel",
+            "jinx": "If the Spy is (or has been) in play, the Damsel is poisoned."
+        },
+        {
+            "character_1": "spy",
+            "character_2": "ogre",
+            "jinx": "The Spy registers as evil to the Ogre."
+        },
+        {
+            "character_1": "spy",
+            "character_2": "poppygrower",
+            "jinx": "If the Poppy Grower has their ability, the Spy does not see the Grimoire."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "clockmaker",
+            "jinx": "The Summoner registers as the Demon to the Clockmaker."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "courtier",
+            "jinx": "If the living Summoner has no ability, the Storyteller has the Summoner ability."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "engineer",
+            "jinx": "If the living Summoner is removed from play, the Storyteller has the Summoner ability."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "hatter",
+            "jinx": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "kazali",
+            "jinx": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "lordoftyphon",
+            "jinx": "If a Lord of Typhon is summoned, they must neighbor a Minion & their other neighbor becomes an evil Minion."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "pithag",
+            "jinx": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "poppygrower",
+            "jinx": "If the Poppy Grower is alive on the 3rd night, the Summoner chooses which Demon but not which player."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "preacher",
+            "jinx": "If the living Summoner has no ability, the Storyteller has the Summoner ability."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "pukka",
+            "jinx": "The Summoner may summon a Pukka on the 2nd night instead of the 3rd."
+        },
+        {
+            "character_1": "summoner",
+            "character_2": "zombuul",
+            "jinx": "If the Summoner summons a dead player into the Zombuul, the Zombuul has already \"died once\"."
+        },
+        {
+            "character_1": "vizier",
+            "character_2": "alsaahir",
+            "jinx": "The Storyteller doesn't declare the Vizier is in play."
+        },
+        {
+            "character_1": "vizier",
+            "character_2": "courtier",
+            "jinx": "If the Vizier loses their ability, they learn this, and cannot die during the day."
+        },
+        {
+            "character_1": "vizier",
+            "character_2": "fearmonger",
+            "jinx": "The Vizier wakes with the Fearmonger, learns who they choose and cannot choose to immediately execute that player."
+        },
+        {
+            "character_1": "vizier",
+            "character_2": "investigator",
+            "jinx": "The Storyteller doesn't declare the Vizier is in play."
+        },
+        {
+            "character_1": "vizier",
+            "character_2": "politician",
+            "jinx": "The Politician might register as evil to the Vizier."
+        },
+        {
+            "character_1": "vizier",
+            "character_2": "preacher",
+            "jinx": "If the Vizier loses their ability, they learn this, and cannot die during the day."
+        },
+        {
+            "character_1": "vizier",
+            "character_2": "zealot",
+            "jinx": "The Zealot might register as evil to the Vizier."
+        },
+        {
+            "character_1": "widow",
+            "character_2": "damsel",
+            "jinx": "If the Widow is (or has been) in play, the Damsel is poisoned."
+        },
+        {
+            "character_1": "widow",
+            "character_2": "poppygrower",
+            "jinx": "If the Poppy Grower has their ability, the Widow does not see the Grimoire."
+        },
+        {
+            "character_1": "alhadikhia",
+            "character_2": "princess",
+            "jinx": "If the Princess nominated & executed a player on their 1st day, no one dies to the Al-Hadikhia tonight."
+        },
+        {
+            "character_1": "alhadikhia",
+            "character_2": "mastermind",
+            "jinx": "If the Al-Hadikhia dies by execution, and the Mastermind is alive, the Al-Hadikhia chooses 3 good players tonight: if all 3 choose to live, evil wins. Otherwise, good wins."
+        },
+        {
+            "character_1": "legion",
+            "character_2": "engineer",
+            "jinx": "If Legion is created, all evil players become Legion. If Legion is in play, the Engineer starts knowing this but has no ability."
+        },
+        {
+            "character_1": "legion",
+            "character_2": "hatter",
+            "jinx": "If Legion is created, all evil players become Legion. If Legion is in play, the Hatter has no ability."
+        },
+        {
+            "character_1": "legion",
+            "character_2": "minstrel",
+            "jinx": "If Legion died by execution today, Legion keeps their ability, but the Minstrel might learn they are Legion."
+        },
+        {
+            "character_1": "legion",
+            "character_2": "politician",
+            "jinx": "The Politician might register as evil to Legion."
+        },
+        {
+            "character_1": "legion",
+            "character_2": "preacher",
+            "jinx": "If the Preacher chooses Legion, Legion keeps their ability, but the Preacher might learn they are Legion."
+        },
+        {
+            "character_1": "legion",
+            "character_2": "summoner",
+            "jinx": "If Legion is summoned, all evil players become Legion."
+        },
+        {
+            "character_1": "legion",
+            "character_2": "zealot",
+            "jinx": "The Zealot might register as evil to Legion."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "banshee",
+            "jinx": "Each night*, the Leviathan chooses an alive good player (different to previous nights): a chosen Banshee dies & gains their ability."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "exorcist",
+            "jinx": "If the Leviathan nominates and executes the Exorcist-chosen player, good wins."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "farmer",
+            "jinx": "Each night*, the Leviathan chooses an alive good player (different to previous nights): a chosen Farmer uses their ability but does not die."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "grandmother",
+            "jinx": "If the Leviathan is in play and the Grandchild dies by execution, evil wins."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "hatter",
+            "jinx": "The Leviathan cannot enter play after day 5."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "innkeeper",
+            "jinx": "If the Leviathan nominates and executes an Innkeeper-protected player, good wins."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "king",
+            "jinx": "If the Leviathan is in play, and at least 1 player is dead, the King learns an alive character each night."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "mayor",
+            "jinx": "If the Leviathan and the Mayor are alive on day 5 & no execution occurs, good wins."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "monk",
+            "jinx": "If the Leviathan nominates and executes the Monk-protected player, good wins."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "pithag",
+            "jinx": "The Leviathan cannot enter play after day 5."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "ravenkeeper",
+            "jinx": "Each night*, the Leviathan chooses an alive player (different to previous nights): a chosen Ravenkeeper uses their ability but does not die."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "sage",
+            "jinx": "Each night*, the Leviathan chooses an alive good player (different to previous nights): a chosen Sage uses their ability but does not die."
+        },
+        {
+            "character_1": "leviathan",
+            "character_2": "soldier",
+            "jinx": "If the Leviathan nominates and executes the Soldier, good wins."
+        },
+        {
+            "character_1": "lilmonsta",
+            "character_2": "hatter",
+            "jinx": "If the Hatter dies & the Demon chooses Lil' Monsta, they also choose a Minion to become."
+        },
+        {
+            "character_1": "lilmonsta",
+            "character_2": "poppygrower",
+            "jinx": "If Lil' Monsta & the Poppy Grower are alive, Minions wake one by one, until one of them chooses to take the Lil' Monsta token."
+        },
+        {
+            "character_1": "lilmonsta",
+            "character_2": "psychopath",
+            "jinx": "If the Psychopath is babysitting Lil' Monsta, they die when executed."
+        },
+        {
+            "character_1": "lilmonsta",
+            "character_2": "magician",
+            "jinx": "If the Magician is alive, the Storyteller chooses which Minion babysits Lil' Monsta."
+        },
+        {
+            "character_1": "lilmonsta",
+            "character_2": "scarletwoman",
+            "jinx": "If Lil' Monsta dies with 5 or more players alive, the Scarlet Woman babysits Lil' Monsta for the rest of the game."
+        },
+        {
+            "character_1": "lilmonsta",
+            "character_2": "vizier",
+            "jinx": "If the Vizier is babysitting Lil' Monsta, they die when executed."
+        },
+        {
+            "character_1": "lleech",
+            "character_2": "mastermind",
+            "jinx": "If the Mastermind is alive and the Lleech host dies by execution, the Lleech lives but loses their ability."
+        },
+        {
+            "character_1": "lleech",
+            "character_2": "slayer",
+            "jinx": "If the Slayer slays the Lleech host, the host dies."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "atheist",
+            "jinx": "During a riot, if the Storyteller is nominated, players vote. If they are \"about to die\", the game ends. If not, they nominate again."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "banshee",
+            "jinx": "Each night*, Riot chooses an alive good player (different to previous nights): a chosen Banshee dies & gains their ability."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "exorcist",
+            "jinx": "If Riot nominates and executes the Exorcist-chosen player, good wins."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "farmer",
+            "jinx": "Each night*, Riot chooses an alive good player (different to previous nights): a chosen Farmer uses their ability but does not die."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "grandmother",
+            "jinx": "If Riot is in play and the Grandchild dies by execution, evil wins."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "innkeeper",
+            "jinx": "If Riot nominates and executes an Innkeeper-protected player, good wins."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "king",
+            "jinx": "If Riot is in play, and at least 1 player is dead, the King learns an alive character each night."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "mayor",
+            "jinx": "The Mayor may choose to stop the riot. If they do so when only 1 Riot is alive, good wins. Otherwise, evil wins."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "monk",
+            "jinx": "If Riot nominates and executes the Monk-protected player, good wins."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "ravenkeeper",
+            "jinx": "Each night*, Riot chooses an alive good player (different to previous nights): a chosen Ravenkeeper uses their ability but does not die."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "sage",
+            "jinx": "Each night*, Riot chooses an alive good player (different to previous nights): a chosen Sage uses their ability but does not die."
+        },
+        {
+            "character_1": "riot",
+            "character_2": "soldier",
+            "jinx": "If Riot nominates and executes the Soldier, good wins."
+        },
+        {
+            "character_1": "vortox",
+            "character_2": "banshee",
+            "jinx": "If the Vortox kills the Banshee, all players learn that the Banshee has died."
+        },
+        {
+            "character_1": "yaggababble",
+            "character_2": "exorcist",
+            "jinx": "If the Exorcist chooses the Yaggababble, the Yaggababble does not kill tonight."
+        }
+    ]
+}
