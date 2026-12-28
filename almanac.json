@@ -6539,7 +6539,7 @@
                 "image_file_name": "Icon_stormcatcher.png"
             },
             {
-                "type": "Fabled"
+                "type": "Loric"
             }
         ],
         "scapegoat": [
@@ -6784,7 +6784,7 @@
                 "name": "Butcher"
             },
             {
-                "ability": "Each day, after the 1st execution, you may nominate again."
+                "ability": "Each day, after the 1st execution, you may nominate again.\n"
             },
             {
                 "quote": "It tastes like chicken. More please."
@@ -6972,7 +6972,7 @@
                 "name": "Deviant"
             },
             {
-                "ability": "If you were funny today, you cannot die by exile."
+                "ability": "If you were funny today, you cannot die by exile.\n"
             },
             {
                 "quote": "Twas the lady's quip, forsooth."
@@ -7441,7 +7441,7 @@
                 "name": "Buddhist"
             },
             {
-                "ability": "For the first 2 minutes of each day, veteran players may not talk."
+                "ability": "For the first 2 minutes of each day, veteran players may not talk.\n"
             },
             {
                 "quote": "You throw thorns. Falling in my silence, they become flowers."
@@ -7454,7 +7454,7 @@
                     "When experienced players find themselves in a game full of beginners, the veterans will often dominate the game due to their enthusiasm and knowledge.",
                     "Players affected by the Buddhist cannot talk at all for the first two minutes of each day. They may not whisper in private, and may not talk to each other. They simply listen.",
                     "This is not a punishment for being talkative. Being talkative is great! Blood on the Clocktower is a talking game, and the more, the merrier. That said, forcing the veterans to stay silent temporarily each day allows the new players to find their own voices, to come up with their own theories, and to take action on their own. It is about fun for everybody.",
-                    "It is common for a player to say \u201cI am a Buddhist\u201d or for the Storyteller to say to them \u201cYou are a Buddhist.\u201d This doesn\u2019t mean that their character is the Buddhist. It is a pleasant shorthand for saying \u201cYou are affected by the Buddhist ability.\u201d This is similar to saying \u201cYou are a Revolutionary.\u201d"
+                    "It is common for a player to say \u201cI am a Buddhist\u201d or for the Storyteller to say to them \u201cYou are a Buddhist.\u201d This doesn\u2019t mean that their character is the Buddhist. It is a pleasant shorthand for saying \u201cYou are affected by the Buddhist ability.\u201d"
                 ]
             },
             {
@@ -7678,7 +7678,7 @@
                 "name": "Fibbin"
             },
             {
-                "ability": "Once per game, 1 good player might get incorrect information."
+                "ability": "Once per game, 1 good player might get incorrect information.\n"
             },
             {
                 "quote": "Tee-hee-hee.\nTee. Hee. Hee."
@@ -7772,7 +7772,7 @@
                 "name": "Sentinel"
             },
             {
-                "ability": "There might be 1 extra or 1 fewer Outsider in play."
+                "ability": "There might be 1 extra or 1 fewer Outsider in play.\n"
             },
             {
                 "quote": "Name, please.\nPapers, please.\nWeapons, please."
@@ -7861,7 +7861,7 @@
                 "name": "Djinn"
             },
             {
-                "ability": "Use the Djinn's special rule. All players know what it is."
+                "ability": "Use the Djinn's special rule. All players know what it is.\n"
             },
             {
                 "quote": "\u0646\u062d\u0646 \u0644\u0633\u0646\u0627 \u0647\u0646\u0627.\n\u0627\u0646\u062a \u0644\u0633\u062a \u062d\u0642\u064a\u0642\u064a.\n\u0643\u0644 \u0634\u064a\u0621 \u0647\u0648 \u0648\u0647\u0645.\n\u0623\u0633\u0626\u0644\u062a\u0643 \u0647\u064a \u062c\u0628\u0644 \u0646\u0627\u0631 \u0641\u064a \u064a\u0648\u0645 \u0635\u0627\u0641\u064d."
@@ -7908,7 +7908,7 @@
                 "name": "Bootlegger"
             },
             {
-                "ability": "This script has homebrew characters or rules."
+                "ability": "This script has homebrew characters or rules.\n"
             },
             {
                 "quote": "I've got the latest shipment from home, a brew I'd like to call 'Barrowfog'. Wanna try?"
@@ -7947,7 +7947,7 @@
                 "image_file_name": "Icon_bootlegger.png"
             },
             {
-                "type": "Fabled"
+                "type": "Loric"
             }
         ],
         "deusexfiasco": [
@@ -8003,7 +8003,7 @@
                 "name": "Ferryman"
             },
             {
-                "ability": "On the final day, all dead players regain their vote token."
+                "ability": "On the final day, all dead players regain their vote token.\n"
             },
             {
                 "quote": "When righteous dreams come, they have the weight of truth."
@@ -8050,7 +8050,7 @@
                 "name": "Gardener"
             },
             {
-                "ability": "The Storyteller assigns 1 or more players' characters."
+                "ability": "The Storyteller assigns 1 or more players' characters.\n"
             },
             {
                 "quote": "Oh now, this won't do. We've got the monkshood mixed in with the wolfsbane and the hemlock is smothering the hellebore! Oh dear me, we'd better start over. Fetch my shears."
@@ -8089,7 +8089,7 @@
                 "image_file_name": "Icon_gardener.png"
             },
             {
-                "type": "Fabled"
+                "type": "Loric"
             }
         ],
         "princess": [
@@ -8189,6 +8189,447 @@
             },
             {
                 "type": "Minion"
+            }
+        ],
+        "bigwig": [
+            {
+                "name": "Big Wig"
+            },
+            {
+                "ability": "Each nominee chooses a player: until voting, only they may speak & they are mad the nominee is good or they might die."
+            },
+            {
+                "quote": "Vanity asks \u2018Is it popular?\u2019\nCowardice asks \u2018Is it safe?\u2019\nConscience asks \u2018Is it right?\u2019\nWho among us will ask:\n\u2018Is it true?\u2019"
+            },
+            {
+                "summary": "The Big Wig gives nominees a defence lawyer."
+            },
+            {
+                "bullets": [
+                    "When nominated, that player must choose a player to speak on their behalf. They may choose living or dead players.",
+                    "Other players are not allowed to speak during this period. This includes the nominated player. If necessary, the Storyteller may use the Hell\u2019s Librarian to enforce this.",
+                    "If the chosen player is mad that the nominee is evil, or not mad enough that the nominee is good, the Storyteller might kill that player.",
+                    "Being mad that \u2018the nominee should not be executed\u2019 might be similar enough to being mad that \u2018the nominee is good\u2019 to avoid being killed by the Storyteller.",
+                    "The Storyteller will make it obvious when the period of silence begins. It ends when voting begins.",
+                    "The player chosen by the nominee may vote for the nominee."
+                ]
+            },
+            {
+                "examples": [
+                    "Alex is claiming to be the Sailor, and is nominated. Alex chooses Evin to speak on his behalf. Evin makes a convincing argument that Alex actually is the Sailor, and that Julian should be executed instead. Evin lives.",
+                    "Marianna is the Hermit, but has not told many people that she is the Hermit. When nominated, she chooses Alex to defend her. Alex says that Marianna is probably a Minion and that it doesn\u2019t matter if Marianna dies or not. Alex dies due to the Big Wig ability."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "Each time a player is nominated, ask them to choose a player. Declare that this player is the only player allowed to speak until the vote begins. During this period, if this player is not mad that the nominee is good, they might die."
+                ]
+            },
+            {
+                "boxes": []
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_bigwig.png"
+            },
+            {
+                "type": "Loric"
+            }
+        ],
+        "tor": [
+            {
+                "name": "Tor"
+            },
+            {
+                "ability": "Players don't know their character or alignment. They learn them when they die."
+            },
+            {
+                "quote": "With thunder as my voice and lightning as my blade, I, the eternal guardian, feast upon the fools who dare approach the forbidden gate. Behold, my sacred goal! To purge the beetle from the belly of the rocky earth, to ensnare it in a net of stars on the hilltop where heaven meets earth."
+            },
+            {
+                "summary": "Tor removes all knowledge of who is who."
+            },
+            {
+                "bullets": [
+                    "Players do not know which character they are.",
+                    "Players do not draw tokens from the bag. The Storyteller puts them directly in the Grimoire at the start of the game.",
+                    "Character abilities work as normal. Players are woken and prompted to use their ability if needed.",
+                    "When a player dies, they learn their character and alignment. Even if they are drunk or poisoned, this information is correct.",
+                    "The Demon and Minions do not know each other."
+                ]
+            },
+            {
+                "examples": [
+                    "Julian, Alex, Evin, Lachlan, Sarah, Marianna and Amy do not know which character they are. Evin wakes each night and learns a thumbs up, but does not know why. Sarah wakes each night to choose a player, but does not know why. Amy wakes each night to choose a player, but does not know why. Sarah is executed and learns that she is the good Monk. Lachlan, guessing that he might be the Slayer, publicly says that he is the Slayer, and chooses Amy. Amy dies. Evin was the General, Lachlan was the Slayer and Amy was the Imp."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "During setup, do not pass the bag to the players. Instead, draw the character tokens from the bag and place them in order in the Grimoire.",
+                    "If a player dies during the day, privately tell them what character and alignment they are. If a player dies at night, wake them, show them the YOU ARE info token, their character token, the YOU ARE info token, and either a thumbs up or a thumbs down."
+                ]
+            },
+            {
+                "boxes": []
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_tor.png"
+            },
+            {
+                "type": "Loric"
+            }
+        ],
+        "zenomancer": [
+            {
+                "name": "Zenomancer"
+            },
+            {
+                "ability": "One or more players each have a goal. When achieved, that player learns a piece of true info."
+            },
+            {
+                "quote": "The universe is a verb not a noun, they say, and it is turtles, turtles all the way down. Turtles all the way down, my friend, turtles all the way down."
+            },
+            {
+                "summary": "The Zenomancer gives mini quests."
+            },
+            {
+                "bullets": [
+                    "One or more players may be given goals by the Storyteller. These goals are given privately. They may be given goals at the beginning of the game, or at some time during the game. Different players may be given goals at different times.",
+                    "A goal can be anything. It can be something to do with the game, or something beyond the game.",
+                    "The Storyteller is the judge of when a goal is achieved. When this happens, the player learns one piece of information about the game. This is true even if they are drunk or poisoned, since this is due to the Zenomancer, not their character.",
+                    "Goals may clash, or may not be achieved.",
+                    "Usually, 1 to 3 goals will be given throughout the game, and most goals will be given at the beginning of the game.",
+                    "Any player may be given a goal, even Travellers and dead players."
+                ]
+            },
+            {
+                "examples": [
+                    "Alex is the Pit-Hag. He is given the goal \u201ccreate an evil Outsider\u201d. Alex turns the Witch into the Sweetheart, and learns that Lewis is the drunk Sage.",
+                    "Evin is given the goal \u201cconvince Sarah that she is the Marionette\u201d. The Storyteller judges that Sarah is adequately confused about whether she is the Marionette or not. Evin learns that there is no Marionette in play. Meanwhile, Ben has the goal \u201cnominate and execute a Minion\u201d. This does not happen, and Ben does not get his Zenomancer information.",
+                    "Julian has the goal to \u201csteal all the comfy pillows from the couch, without touching them\u201d. Amy has the same goal. Amy convinces Marianna to engage Julian in a private chat while Abdallah steals the pillows and gives them to her. Amy learns that the Demon is a Fang Gu."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "At any time, communicate to a player that they have a goal. Either tell them privately, or wake them at night and show them a written note. Mark this player with the Zenomancer\u2019s GOAL reminder."
+                ]
+            },
+            {
+                "boxes": [
+                    "Add \u201c...without telling anyone your goal\u201d to make your goals more interesting. Most goals are more fun for the player if they are unable to communicate it."
+                ]
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_zenomancer.png"
+            },
+            {
+                "type": "Loric"
+            }
+        ],
+        "cacklejack": [
+            {
+                "name": "Cacklejack"
+            },
+            {
+                "ability": "Each day, choose a player: a different player changes character tonight."
+            },
+            {
+                "quote": "Wire \u03b1 To wire \u03b2. LigHt oN. BuZZer off. GAzOinks! Arms STra1ght. FingER 2 nose. hOooLd stiLL. BoiNgo-banGo! Ha-ha-ha!"
+            },
+            {
+                "summary": "The Cacklejack causes character-changing chaos."
+            },
+            {
+                "bullets": [
+                    "The Storyteller chooses one player to change character each night. This player can be evil or good, dead or alive.",
+                    "The Storyteller also chooses which character they become. This may be an in-play or a not-in-play character.",
+                    "Each day, the Cacklejack chooses a player that is immune - the Storyteller must choose a different player to change character that night.",
+                    "The Cacklejack may choose publicly or privately, but must choose during the day.",
+                    "Each time a player\u2019s character changes, this is treated as a new instance of that character ability. For example, if a player becomes the Chef on Night 3, they immediately learn how many pairs of evil players there are."
+                ]
+            },
+            {
+                "examples": [
+                    "During the day, the Cacklejack chooses Evin. That night, Amy changes from the Acrobat into the Clockmaker. Amy learns a 2.",
+                    "During the day, the Cacklejack chooses Abdallah. That night, Julian changes from the Drunk into the Flowergirl. Julian does not learn that he is now sober.",
+                    "During the day, the Cacklejack chooses Alex. That night, Lachlan changes from the Leviathan into the Shabaloth. Lachlan has fun."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "Each day, the Cacklejack chooses a player. Mark them with the NOT ME reminder.",
+                    "Each night, except the first, replace any player\u2019s character token with a different character token. Wake that player. Show the YOU ARE info token, and their new character token, then put them to sleep."
+                ]
+            },
+            {
+                "boxes": [
+                    "Remember that the night order is just a guide. The Cacklejack may act at any point in the night if you need it to."
+                ]
+            },
+            {
+                "alignment": "Both"
+            },
+            {
+                "image_file_name": "Icon_cacklejack.png"
+            },
+            {
+                "type": "Traveller"
+            }
+        ],
+        "godofug": [
+            {
+                "name": "God Of Ug"
+            },
+            {
+                "ability": "One Ug hat. When wear Ug hat, must speak one sound at a time but vote twice. If fail, pass Ug hat."
+            },
+            {
+                "quote": "Blessed are my children, for they see the beauty in simple things."
+            },
+            {
+                "summary": "The God of Ug makes players speak one-syllable words only."
+            },
+            {
+                "bullets": [
+                    "When the player wearing the Ug hat votes, their vote counts as two votes. Use a physical hat if you can.",
+                    "Any word that has one syllable counts. Shenanigans with hyphenated words don\u2019t count. Saying a single multisyllabic word is enough to lose the Ug hat.",
+                    "The Storyteller chooses who first wears the Ug hat. If a player says a multisyllabic word, or if the player takes too long to speak, or if the player isn\u2019t having any fun, or if the player has been wearing the hat for too long, the Storyteller chooses a new player to wear the hat.",
+                    "Any player may wear the Ug hat. They may refuse it if they want. A player may have the Ug hat more than once.",
+                    "If the Storyteller is not present, the honor system is used. Any player who catches the player wearing the Ug hat saying multisyllabic words may say so, and the Ug hat is removed.",
+                    "The Storyteller may choose a new player each day to start with the Ug hat, or keep the same player as the previous day."
+                ]
+            },
+            {
+                "examples": [
+                    " Amy is wearing the Ug hat. When nominated, she says, \u201cIt not me. I think Ben has been the talk with the bad guy. He bad.\u201d Amy keeps the Ug hat.",
+                    " Lewis has the Ug hat. In a private conversation with Julian and Alex, Lewis says, \u201cI think that you are both good. I am the bird thing that can see one guy when I die. I want the Demon to kill me so that I get the guy and know things to tell you in the day that is next.\u201d The Storyteller gives Abdallah the Ug hat, because \u201cDemon\u201d is a multisyllabic word."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "When the game begins, give the Ug hat to any player. If you or any player catches that player saying a multisyllabic word, give the Ug hat to a different player.",
+                    "If the player wearing the Ug hat votes, it counts as two votes."
+                ]
+            },
+            {
+                "boxes": [
+                    "Optional rule: If wearing the Ug hat becomes unfunny, limit it to the nomination phase only."
+                ]
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_godofug.png"
+            },
+            {
+                "type": "Loric"
+            }
+        ],
+        "hindu": [
+            {
+                "name": "Hindu"
+            },
+            {
+                "ability": "The first 4 players to die are immediately reincarnated as Travellers of the same alignment."
+            },
+            {
+                "quote": "\u091a\u0924\u094d\u0935\u093e\u0930\u094b \u092e\u0943\u0924\u094d\u092f\u0941\u092e\u0927\u094d\u092f\u0947 \u092a\u0924\u0928\u094d\u0924\u093f,\n\u091a\u0924\u094d\u0935\u093e\u0930\u094b \u092f\u093e\u0924\u094d\u0930\u0940 \u092a\u0941\u0928\u0930\u0941\u0926\u094d\u0917\u0924\u093e\u0903\u0964\n\u091a\u0924\u094d\u0935\u093e\u0930\u094b \u0927\u0930\u094d\u092e\u0947 \u0938\u094d\u0925\u093f\u0924\u091a\u093f\u0924\u094d\u0924\u0935\u0943\u0924\u094d\u0924\u0947\u0903,\n\u091a\u0924\u094d\u0935\u093e\u0930 \u090f\u0937\u093e\u0902 \u0928 \u092a\u0941\u0928\u0903 \u0915\u094d\u0937\u092f\u0903\u0965"
+            },
+            {
+                "summary": "The Hindu gives players that die early a new life."
+            },
+            {
+                "bullets": [
+                    "The first four players to die become Travellers.",
+                    "It doesn\u2019t matter how the players died.",
+                    "The Storyteller chooses which Traveller the player becomes. This is different to the normal rule that players choose their Traveller. The players\u2019 alignment stays the same as it was before death.",
+                    "If the script has five recommended Travellers, the Storyteller chooses from those.",
+                    "Death is never simultaneous. For example, if the Shabaloth kills two players at night, it kills one, then the other.",
+                    "If the Demon is one of the first four players to die, the game ends and good wins."
+                ]
+            },
+            {
+                "examples": [
+                    " Julian is a Princess. He is executed and becomes the Gangster.",
+                    " Lachlan is the Sweetheart. He dies and becomes the Cacklejack. Nobody is drunk because the Sweetheart is no longer in play. Evin is the Engineer. He dies and becomes the Judge. That night, the Po kills Marianna, Abdallah, and Lewis. Marianna becomes the Gnome and Abdallah becomes the Harlot."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "If a player dies, they become a Traveller character of your choice. Declare which Traveller they are.",
+                    "When four players have died and become Travellers, players die as normal."
+                ]
+            },
+            {
+                "boxes": [
+                    "Optional rule: If the Demon becomes a Traveller, a Minion becomes the Demon."
+                ]
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_hindu.png"
+            },
+            {
+                "type": "Loric"
+            }
+        ],
+        "knaves": [
+            {
+                "name": "Knaves"
+            },
+            {
+                "ability": "There are 2 Storytellers: one lies & one tells the truth. Once per game, at dusk, they might switch."
+            },
+            {
+                "quote": "Every wall is a door. Every meal is a feast."
+            },
+            {
+                "summary": "The Knaves are two Storytellers."
+            },
+            {
+                "bullets": [
+                    "When the Knaves is in play, there are two Storytellers. When players get their information from character abilities, one Storyteller gives true information, and the other Storyteller gives false information.",
+                    "The players do not know which Storyteller is which. Each player chooses which Storyteller will give them information each time that they communicate.",
+                    "Storytellers always tell the truth when it comes to game rules, and non-character ability information, such as declaring who has been nominated, giving Demon bluffs, the Minion info step etc.",
+                    "If a player is drunk or poisoned, a Storyteller can tell the truth or lie.",
+                    "Once per game, usually when the good players start to figure out which Storyteller is which, the truth-telling Storyteller can become the lying Storyteller, and vice versa."
+                ]
+            },
+            {
+                "examples": [
+                    "There are two Storytellers, Ben and Lachlan. The Chef wakes and chooses Lachlan, who is the lying Storyteller. The Chef learns a \"3\", even though there are only 2 pairs of evil players.",
+                    "Later that game, the Storytellers switch. The Savant visits Ben and Lachlan and chooses Lachlan. The Savant learns 2 pieces of true information."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "There are two Storytellers. Before the 1st night, decide which of you will tell the truth, and which will lie.",
+                    "Each night when a player wakes to receive information due to their ability, or when a player visits the Storyteller during the day, prompt them to choose which Storyteller will give them their info.",
+                    "Once per game, at dusk, if both Storytellers agree, the truth-telling Storyteller becomes the lying Storyteller, and the lying Storyteller becomes the truth-telling Storyteller."
+                ]
+            },
+            {
+                "boxes": []
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_knaves.png"
+            },
+            {
+                "type": "Loric"
+            }
+        ],
+        "pope": [
+            {
+                "name": "Pope"
+            },
+            {
+                "ability": "There are duplicate good characters in play. They might also be bluffs."
+            },
+            {
+                "quote": "...Pulcherrimae."
+            },
+            {
+                "summary": "The Pope creates duplicate character claims."
+            },
+            {
+                "bullets": [
+                    "A Townsfolk or an Outsider, or both, have multiple copies in play.",
+                    "There may be one character that has multiple copies in play, or multiple characters that have multiple copies in play.",
+                    "There may be 2 characters that are the same, or as many as the Storyteller has tokens to accommodate.",
+                    "These characters might be a part of the 3 bluffs given to the Demon.",
+                    "The Storyteller will need multiple copies of the game, or at least some way to access identical character tokens, in order to run this character... for now.",
+                    "Duplicate Outsider characters may cause an unusual number of Outsiders. Duplicate Townsfolk characters may not."
+                ]
+            },
+            {
+                "examples": [
+                    " Doug, Ben, and Sarah are all Empaths. Doug learns a \u201c1\u201d. Ben learns a \u201c0\u201d. Sarah learns a \u201c2\u201d.",
+                    " Lewis and Abdallah are Generals. Evin is the Drunk who thinks he is a General. Alex and Julian are Zealots, and Marianna is the Xaan bluffing as a Zealot."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "During setup, swap any Townsfolk tokens for duplicates of an in-play Townsfolk or Outsider character token. You may do this more than once.",
+                    "During the DEMON INFO step, you may give the Demon one, two, or three of these duplicate character tokens as bluffs."
+                ]
+            },
+            {
+                "boxes": [
+                    "Think carefully about giving in-play characters as bluffs to the Demon. Some characters may make the game too difficult for the evil team."
+                ]
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_pope.png"
+            },
+            {
+                "type": "Loric"
+            }
+        ],
+        "ventriloquist": [
+            {
+                "name": "Ventriloquist"
+            },
+            {
+                "ability": "If a player is mad as a fresh character during their nomination, they might not die if executed today."
+            },
+            {
+                "quote": "Well, folks, gather \u2018round! This here\u2019s my pal Charlie, and he\u2019s got a mouth on him that\u2019d make a mule blush. But don\u2019t worry folks, I do all the talkin\u2019... or do I?"
+            },
+            {
+                "summary": "The Ventriloquist rewards players for lying about who they are."
+            },
+            {
+                "bullets": [
+                    "Being \"mad as a fresh character\" means to claim to be a character that is different to a character that you have previously claimed to be.",
+                    "A player benefits from the Ventriloquist only if they are mad as a fresh character during the time that they are nominated.",
+                    "It doesn\u2019t matter what their real character is. Players may be mad as a fake character then later mad as their real character, mad as their real character then later mad as a fake character, or mad as two fake characters.",
+                    "If the player does not die, they learn this after the execution happens. They don\u2019t learn whether it was due to the Ventriloquist or not.",
+                    "The Storyteller judges whether the player is mad or not, and might let them die even if they were convincingly mad.",
+                    "This can protect the Demon, but the Storyteller will not protect the Demon if that means that evil wins.",
+                    "A player is only protected from dying on the same day that they were mad as a fresh character."
+                ]
+            },
+            {
+                "examples": [
+                    " Abdallah is the Gambler. On the 1st day, he is mad that he is the Gambler. When nominated, he is mad that he is the Hatter. Later that day, Abdallah is executed and does not die.",
+                    " Marianna is the Professor. She has been claiming to be the Empath all game. When nominated, she claims to be the Huntsman. When executed, Marianna does not die.",
+                    " Julian is the Hermit. Julian is quiet for 3 days. When nominated, Julian is mad as the Knight, and says that Evin and Alex are not the Demon. When executed, Julian dies, because he was not mad as a fresh character."
+                ]
+            },
+            {
+                "how-to-run": [
+                    "When a player is nominated, before the vote is completed, if they are mad as a character that is different from a character they have been mad as previously, even if either character is their true character, and that player becomes about to die, mark them with the MAD reminder.",
+                    "If an execution occurs, and the executee is marked MAD due to the Ventriloquist, declare that they are executed and you may declare that they do not die."
+                ]
+            },
+            {
+                "boxes": []
+            },
+            {
+                "alignment": "Storyteller"
+            },
+            {
+                "image_file_name": "Icon_ventriloquist.png"
+            },
+            {
+                "type": "Loric"
             }
         ]
     }

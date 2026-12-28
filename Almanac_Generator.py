@@ -435,9 +435,8 @@ def intro_paragraph_page(doc):
         p = doc.add_paragraph()
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_run = p.add_run(line)
-        p_run.bold = True
-        p_run.font.size = Pt(16)
-        p_run.font.name = "Dumbledor 1"
+        p_run.font.size = Pt(12)
+        p_run.font.name = "Franklin Gothic Book"
     return doc
 
 
